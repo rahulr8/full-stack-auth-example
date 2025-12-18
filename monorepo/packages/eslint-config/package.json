@@ -1,0 +1,19 @@
+{
+  "name": "@kpi/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "files": [
+    "library.js",
+    "next.js",
+    "react-internal.js"
+  ],
+  "devDependencies": {
+    "eslint-config-turbo": "^2.5.5",
+    "eslint-config-next": "15.4.5",
+    "eslint-config-prettier": "^10.1.5",
+    "eslint-plugin-only-warn": "^1.1.0",
+    "@typescript-eslint/parser": "^8.37.0",
+    "@typescript-eslint/eslint-plugin": "^8.37.0",
+    "typescript": "^5.8.3"
+  }
+}

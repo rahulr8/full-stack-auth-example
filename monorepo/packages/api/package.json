@@ -1,0 +1,31 @@
+{
+  "name": "@kpi/api",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./index.ts",
+      "default": "./index.ts"
+    }
+  },
+  "scripts": {
+    "dev": "tsc --watch",
+    "build": "tsc",
+    "format": "prettier --write .",
+    "codegen": "openapi-ts"
+  },
+  "dependencies": {
+    "@kpi/ui": "*",
+    "@tanstack/react-query": "^5.76.1",
+    "typescript": "^5.2.2"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@hey-api/openapi-ts": "^0.66.3",
+    "@tanstack/react-query-devtools": "^5.76.1",
+    "@hey-api/client-fetch": "^0.10.0",
+    "@hey-api/client-next": "^0.3.0"
+  }
+}

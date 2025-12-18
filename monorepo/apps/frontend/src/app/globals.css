@@ -1,0 +1,49 @@
+@import "@kpi/ui/styles.css";
+
+/* Add any frontend-specific global styles here */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply border-border;
+}
+body {
+  @apply bg-background text-foreground;
+}
+
+/* Default text styles */
+p,
+span {
+  @apply text-white;
+}
+
+/* Default header styles */
+h1 {
+  @apply text-white text-xl font-semibold;
+}
+
+.text-extra-light {
+  @apply text-white/40;
+}
+
+/* Light text variant */
+.text-light {
+  @apply text-white/60;
+}
+
+/* Form styling */
+@layer components {
+  .form-label {
+    @apply text-white text-sm font-medium;
+  }
+}
+
+.scrollbar-hide {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome/Safari/Webkit */
+}

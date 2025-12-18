@@ -1,0 +1,22 @@
+# turbo
+.turbo
+
+# dependencies
+node_modules/
+
+# Dist
+dist/
+
+# misc
+.DS_Store
+
+# TypeScript incremental compilation cache
+*.tsbuildinfo
+
+#cursor rules
+.cursor/
+
+#Env
+.env
+
+.vscode/

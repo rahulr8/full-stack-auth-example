@@ -1,0 +1,80 @@
+const OpCodesEmptyState = ({ className }: { className?: string }) => {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="109"
+      height="47"
+      viewBox="0 0 109 47"
+      fill="none"
+      className={className}
+    >
+      <path
+        d="M36.795 13.3174H5.6187C3.06786 13.3174 1 15.3852 1 17.9361V28.7131C1 31.2639 3.06787 33.3318 5.61871 33.3318H36.795M79.518 21.785V25.249"
+        stroke="white"
+        strokeOpacity="0.19"
+        strokeWidth="0.769784"
+      />
+      <rect
+        x="41.0293"
+        y="1"
+        width="66.9712"
+        height="18.4748"
+        rx="4.6187"
+        stroke="white"
+        strokeOpacity="0.19"
+        strokeWidth="0.769784"
+      />
+      <rect
+        x="41.0293"
+        y="27.9424"
+        width="66.9712"
+        height="18.4748"
+        rx="4.6187"
+        stroke="white"
+        strokeOpacity="0.19"
+        strokeWidth="0.769784"
+      />
+      <rect
+        x="6.38867"
+        y="20.2451"
+        width="6.15827"
+        height="6.15827"
+        rx="3.07914"
+        stroke="white"
+        strokeOpacity="0.26"
+        strokeWidth="0.769784"
+      />
+      <rect
+        x="47.1875"
+        y="7.1582"
+        width="6.15827"
+        height="6.15827"
+        rx="0.769784"
+        stroke="white"
+        strokeOpacity="0.26"
+        strokeWidth="0.769784"
+      />
+      <rect
+        x="7.92773"
+        y="21.7842"
+        width="3.07914"
+        height="3.07914"
+        rx="1.53957"
+        fill="white"
+        fillOpacity="0.1"
+      />
+      <rect
+        x="47.1875"
+        y="34.1016"
+        width="6.15827"
+        height="6.15827"
+        rx="0.769784"
+        stroke="white"
+        strokeOpacity="0.26"
+        strokeWidth="0.769784"
+      />
+    </svg>
+  );
+};
+
+export { OpCodesEmptyState };
